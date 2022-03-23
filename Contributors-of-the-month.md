@@ -1,0 +1,24 @@
+As we have kicked off the **Contributor of the Month** initiative as described [in this blog post](https://cartographer.sh/posts/contributor-of-the-month/), you can find here our top contributors for each month:
+
+# March 2022
+
+## Community advocate
+**Scott Rosenberg**    
+Github: [vrabbi](https://github.com/vrabbi)   
+Twitter: [@vrabbi_il](https://twitter.com/VRAbbi_IL)   
+Joining community meetings/office hours, contributing to discussions, and even answering other user's questions on Slack are some of the ways 
+Scott is helping us shape an engaged community for Cartographer
+
+## Code contributor
+**Benjamin Guttmann**   
+Github: [benjaminguttmann-avtq](https://github.com/benjaminguttmann-avtq)   
+Twitter: [@benjamin_a9s](https://twitter.com/Benjamin_a9s)   
+With 4 merged PRs Benjamin tackled the majority of the good-first-issues in the repo in a single month
+
+## Content contributor  
+**Cora Iberkleid**   
+Github: [ciberkleid](https://github.com/ciberkleid)   
+Twitter: [@ciberkleid](https://twitter.com/ciberkleid)   
+Live streams, CFP submissions, talks and blogs are under the portfolio of content 
+Cora
+ has been creating for Cartographer.
