@@ -23,3 +23,11 @@ Live streams, CFP submissions, talks and blogs are under the portfolio of conten
 Cora
  has been creating for Cartographer.
 
+# April 2022
+## Content contributor  
+**Benoit Moussaud**   
+Github: [bmoussaud](https://github.com/bmoussaud)   
+Twitter: [@bmoussaud](https://twitter.com/bmoussaud)   
+Working on his own on a proposal that got accepted for 
+@KubeCon_ EU (https://sched.co/ytks) and keeping spreading the word about Cartographer, makes 
+Benoit our Content Contributor of the Month!
