@@ -37,5 +37,5 @@ Benoit our Content Contributor of the Month!
 **Evan Anderson**     
 Github: [evankanderson]
 (https://github.com/evankandersson)           
-Twitter: [@e_k_anderson](https://twitter.com/e_k_anderson)   
+Twitter: [@e_k_anderson] (https://twitter.com/e_k_anderson)   
 Working on 3 enhancements for the project and advising from his ample experience makes Evan our Code Contributor of the Month
