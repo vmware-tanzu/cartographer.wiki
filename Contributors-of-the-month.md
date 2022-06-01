@@ -35,7 +35,13 @@ Benoit our Content Contributor of the Month!
 # May 2022
 ## Code contributor   
 **Evan Anderson**     
-Github: [evankanderson]
-(https://github.com/evankandersson)           
-Twitter: [@e_k_anderson] (https://twitter.com/e_k_anderson)   
+Github: [evankanderson](https://github.com/evankandersson)           
+Twitter: [@e_k_anderson](https://twitter.com/e_k_anderson)   
 Working on 3 enhancements for the project and advising from his ample experience makes Evan our Code Contributor of the Month
+
+# June 2022  
+## Content contributor
+**Mae Large**  
+Github: [mpluya](https://github.com/mpluya)   
+Twitter: [@maylarge](https://twitter.com/maylarge)   
+Sent a PR to improve the git-writer example and has created and delivered several demos using Cartographer
