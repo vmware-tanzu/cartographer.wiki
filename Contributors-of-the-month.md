@@ -45,3 +45,10 @@ Working on 3 enhancements for the project and advising from his ample experience
 Github: [mpluya](https://github.com/mpluya)   
 Twitter: [@maylarge](https://twitter.com/maylarge)   
 Sent a PR to improve the git-writer example and has created and delivered several demos using Cartographer
+
+# July 2022   
+## Content contributor
+**Thomas Vitale**  
+Github: [@ThomasVitale](https://github.com/ThomasVitale)     
+Twitter: [@vitalethomas](https://twitter.com/vitalethomas)    
+He gave a talk at [@GOTOcon](https://speakerdeck.com/thomasvitale/developer-experience-with-java-on-kubernetes-jbcnconf-2022) Aarhus featuring Cartographer and he also collected great feedback from attendees to share with the maintainer's team
